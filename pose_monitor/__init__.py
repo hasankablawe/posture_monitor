@@ -1,0 +1,3 @@
+"""
+PostureGuard core package.
+"""
